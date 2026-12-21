@@ -1,6 +1,6 @@
 # Hybrid Agentic-Optimistic Oracle for Conviction Markets
 
-**Author:** Vishal Menon (@vmcrypta)  
+**Author:** Vishal Menon (@itsvishalmenon)  
 **Date:** April 24, 2026  
 **Submitted to:** Conviction Markets Request for Builders  
 **Repository:** https://github.com/vishal10menon/conviction-hybrid-oracle-proposal
